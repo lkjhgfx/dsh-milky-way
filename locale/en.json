@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Milky Way Atlas 3D",
+    "description": "Open an explorable 3D Milky Way inside DeepSeek Harness: spiral arms, bulge, nebulae, dust lanes and globular clusters, a Sagittarius A* black-hole event horizon, a 3D Earth administrative atlas with offline landmark photos, a live solar-system ephemeris, and nine near-Earth spacecraft with real TLE/SGP4 orbits and first-person views. Everything is bundled and works offline. Click “银河系 3D” in the chat header to open it; press Esc to close. Visuals are procedural scientific visualization; solar-system sizes and spacecraft models are exaggerated/compressed for display and are not official engineering CAD.",
+    "detail": "docs/DETAIL.md"
+  }
+}
