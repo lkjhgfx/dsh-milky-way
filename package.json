@@ -1,0 +1,46 @@
+{
+  "name": "dsh-milky-way",
+  "version": "1.0.0",
+  "description": "A WebGL Milky Way atlas for DeepSeek Harness: 3D galaxy, Gargantua-style Sagittarius A*, Earth atlas, solar system and live TLE/SGP4 spacecraft.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lkjhgfx/dsh-milky-way.git"
+  },
+  "homepage": "https://github.com/lkjhgfx/dsh-milky-way#readme",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "docs",
+    "app/milky-way.htm"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
